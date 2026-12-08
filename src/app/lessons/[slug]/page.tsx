@@ -9,13 +9,15 @@ export function generateStaticParams() {
   return lessons.map((lesson) => ({ slug: lesson.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const lesson = getLesson(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const lesson = getLesson(slug);
   return { title: lesson?.title ?? "Lesson", description: lesson?.definition };
 }
 
-export default function LessonPage({ params }: { params: { slug: string } }) {
-  const lesson = getLesson(params.slug);
+export default async function LessonPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const lesson = getLesson(slug);
   if (!lesson) notFound();
   const index = lessons.findIndex((item) => item.slug === lesson.slug);
   const previous = lessons[index - 1];

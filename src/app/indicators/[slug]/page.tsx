@@ -9,13 +9,15 @@ export function generateStaticParams() {
   return indicators.map((indicator) => ({ slug: indicator.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const item = getIndicator(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const item = getIndicator(slug);
   return { title: item?.name ?? "Indicator", description: item?.definition };
 }
 
-export default function IndicatorPage({ params }: { params: { slug: string } }) {
-  const item = getIndicator(params.slug);
+export default async function IndicatorPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const item = getIndicator(slug);
   if (!item) notFound();
   const index = indicators.findIndex((entry) => entry.slug === item.slug);
   const previous = indicators[index - 1];
