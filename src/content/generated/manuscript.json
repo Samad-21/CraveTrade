@@ -1,0 +1,1732 @@
+{
+  "lessons": [
+    {
+      "id": "0.1",
+      "slug": "0-1-what-is-smc",
+      "title": "What Is SMC (Smart Money Concepts)?",
+      "phase": "Foundation",
+      "phaseIndex": 0,
+      "definition": "SMC is a framework for interpreting price structure, potential order concentrations and price reactions. Forex exchanges one currency for another; EUR/USD quotes dollars per euro. Banks, funds, businesses and retail traders participate.",
+      "coreConcepts": "The five pillars are structure, liquidity, price zones, timing and risk. ICT means Inner Circle Trader, a related methodology.",
+      "insightsAndMistakes": "Charts cannot reveal institutional intent directly. Avoid assuming every movement is engineered.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "SMC is a framework for interpreting price structure, potential order concentrations and price reactions. Forex exchanges one currency for another; EUR/USD quotes dollars per euro. Banks, funds, businesses and retail traders participate."
+        },
+        {
+          "kind": "diagram",
+          "variant": "0.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "The five pillars are structure, liquidity, price zones, timing and risk. ICT means Inner Circle Trader, a related methodology."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Charts cannot reveal institutional intent directly. Avoid assuming every movement is engineered."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "0.2",
+      "slug": "0-2-candlestick-anatomy-body-wick-and-momentum",
+      "title": "Candlestick Anatomy: Body, Wick and Momentum",
+      "phase": "Foundation",
+      "phaseIndex": 0,
+      "definition": "A candle records open, high, low and close (OHLC). The body connects open and close; wicks extend to the extremes.",
+      "coreConcepts": "Body ratio = 100 × absolute(close − open)/(high − low), when range is nonzero. A large body can indicate momentum; a long wick can indicate rejection. Four M15 candles form an H1 candle when aligned.",
+      "insightsAndMistakes": "A 70% body threshold is a convention, not a law. A single candle does not establish a trend.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A candle records open, high, low and close (OHLC). The body connects open and close; wicks extend to the extremes."
+        },
+        {
+          "kind": "diagram",
+          "variant": "0.2"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Body ratio = 100 × absolute(close − open)/(high − low), when range is nonzero. A large body can indicate momentum; a long wick can indicate rejection. Four M15 candles form an H1 candle when aligned."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "A 70% body threshold is a convention, not a law. A single candle does not establish a trend."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "0.3",
+      "slug": "0-3-swing-high-and-swing-low-how-to-mark-swings",
+      "title": "Swing High and Swing Low: How to Mark Swings",
+      "phase": "Foundation",
+      "phaseIndex": 0,
+      "definition": "A swing high is a local peak; a swing low is a local trough.",
+      "coreConcepts": "One objective rule requires two lower highs on each side of a peak, or two higher lows on each side of a trough. Mark wick extremes. Distinguish major and minor swings.",
+      "insightsAndMistakes": "A pivot is only confirmed after the required later candles close. Avoid look-ahead bias.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A swing high is a local peak; a swing low is a local trough."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "One objective rule requires two lower highs on each side of a peak, or two higher lows on each side of a trough. Mark wick extremes. Distinguish major and minor swings."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "A pivot is only confirmed after the required later candles close. Avoid look-ahead bias."
+        },
+        {
+          "kind": "diagram",
+          "variant": "0.3"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "0.4",
+      "slug": "0-4-timeframes-lot-size-and-1-risk",
+      "title": "Timeframes, Lot Size and 1% Risk",
+      "phase": "Foundation",
+      "phaseIndex": 0,
+      "definition": "A timeframe is the duration represented by each candle. A pip is typically 0.0001 for most currency pairs and 0.01 for JPY pairs. A standard FX lot typically represents 100,000 base currency units.",
+      "coreConcepts": "Balance excludes unrealized results; equity includes them. Margin is collateral; free margin is equity less used margin. Leverage magnifies exposure. Planned risk = equity × risk fraction. Lots = risk/(stop distance × value per lot per distance unit). Example: $1,000 equity, 1% risk, EUR/USD 20-pip stop, $10/pip per lot = 0.05 lots. Gold with 100 oz/lot and $5 stop = 0.02 lots.",
+      "insightsAndMistakes": "Contract sizes vary. Spread, commissions and slippage increase costs. Ten successive 1% equity losses leave $904.38; ten 5% losses leave $598.74. Stops do not guarantee execution price.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A timeframe is the duration represented by each candle. A pip is typically 0.0001 for most currency pairs and 0.01 for JPY pairs. A standard FX lot typically represents 100,000 base currency units."
+        },
+        {
+          "kind": "diagram",
+          "variant": "0.4"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Balance excludes unrealized results; equity includes them. Margin is collateral; free margin is equity less used margin. Leverage magnifies exposure. Planned risk = equity × risk fraction. Lots = risk/(stop distance × value per lot per distance unit). Example: $1,000 equity, 1% risk, EUR/USD 20-pip stop, $10/pip per lot = 0.05 lots. Gold with 100 oz/lot and $5 stop = 0.02 lots."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Contract sizes vary. Spread, commissions and slippage increase costs. Ten successive 1% equity losses leave $904.38; ten 5% losses leave $598.74. Stops do not guarantee execution price."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.1",
+      "slug": "1-1-market-structure-hh-hl-lh-ll",
+      "title": "Market Structure: HH, HL, LH, LL",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "Market structure compares successive swing extremes. HH = higher high; HL = higher low; LH = lower high; LL = lower low.",
+      "coreConcepts": "Bullish structure forms HH and HL; bearish structure forms LH and LL. Ranges lack consistent directional progression.",
+      "insightsAndMistakes": "Use consistent swing rules and timeframe. One bullish candle is not a bullish trend.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Market structure compares successive swing extremes. HH = higher high; HL = higher low; LH = lower high; LL = lower low."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Bullish structure forms HH and HL; bearish structure forms LH and LL. Ranges lack consistent directional progression."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Use consistent swing rules and timeframe. One bullish candle is not a bullish trend."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.1"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.2",
+      "slug": "1-2-break-of-structure-bos",
+      "title": "Break of Structure (BOS)",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "BOS is a break of a significant structural level in the prevailing trend direction.",
+      "coreConcepts": "Bullish BOS breaks a prior structural high; bearish BOS breaks a prior structural low. This course uses a candle close beyond the level as confirmation.",
+      "insightsAndMistakes": "Displacement adds context, not certainty. Do not label every minor fluctuation BOS.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "BOS is a break of a significant structural level in the prevailing trend direction."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Bullish BOS breaks a prior structural high; bearish BOS breaks a prior structural low. This course uses a candle close beyond the level as confirmation."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Displacement adds context, not certainty. Do not label every minor fluctuation BOS."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.2"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.3",
+      "slug": "1-3-change-of-character-choch",
+      "title": "Change of Character (CHoCH)",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "CHoCH is a break of significant structure against the prevailing trend.",
+      "coreConcepts": "Bullish CHoCH breaks a significant lower high; bearish CHoCH breaks a significant higher low. Confirm with a candle close beyond the level.",
+      "insightsAndMistakes": "A possible change, not proof of reversal. Do not confuse ordinary pullbacks with structural breaks.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "CHoCH is a break of significant structure against the prevailing trend."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Bullish CHoCH breaks a significant lower high; bearish CHoCH breaks a significant higher low. Confirm with a candle close beyond the level."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "A possible change, not proof of reversal. Do not confuse ordinary pullbacks with structural breaks."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.3"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.4",
+      "slug": "1-4-internal-vs-swing-structure",
+      "title": "Internal vs Swing Structure",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "Swing structure describes major movements; internal structure describes smaller movements within them.",
+      "coreConcepts": "Mark major extremes first, then smaller swings. Internal bearish movement can coexist with bullish swing structure.",
+      "insightsAndMistakes": "Do not assign equal significance to every break.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Swing structure describes major movements; internal structure describes smaller movements within them."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.4"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Mark major extremes first, then smaller swings. Internal bearish movement can coexist with bullish swing structure."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Do not assign equal significance to every break."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.5",
+      "slug": "1-5-protected-high-low-and-valid-pullback",
+      "title": "Protected High/Low and Valid Pullback",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "A protected swing is a significant turning point preceding confirmed continuation.",
+      "coreConcepts": "A protected low precedes bullish BOS; a protected high precedes bearish BOS. A valid pullback satisfies the chosen swing rules.",
+      "insightsAndMistakes": "Protected does not mean guaranteed to hold. Wait for continuation confirmation before assigning the label.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A protected swing is a significant turning point preceding confirmed continuation."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "A protected low precedes bullish BOS; a protected high precedes bearish BOS. A valid pullback satisfies the chosen swing rules."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Protected does not mean guaranteed to hold. Wait for continuation confirmation before assigning the label."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.5"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.6",
+      "slug": "1-6-inducement-idm",
+      "title": "Inducement (IDM)",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "Inducement describes an internal level that may attract early participation before being breached.",
+      "coreConcepts": "Identify a prominent internal swing within a broader movement; distinguish it from the major structural extreme.",
+      "insightsAndMistakes": "This is an interpretation, not evidence of deliberate institutional action. Not every internal swing qualifies.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Inducement describes an internal level that may attract early participation before being breached."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.6"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Identify a prominent internal swing within a broader movement; distinguish it from the major structural extreme."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "This is an interpretation, not evidence of deliberate institutional action. Not every internal swing qualifies."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "1.7",
+      "slug": "1-7-multi-timeframe-structure",
+      "title": "Multi-Timeframe Structure",
+      "phase": "Market Structure",
+      "phaseIndex": 1,
+      "definition": "Higher timeframe (HTF) gives broader context; lower timeframe (LTF) gives detail.",
+      "coreConcepts": "Example: H4 for broader direction, H1 for intermediate structure, M15 for detail. Directional bias is a provisional expectation.",
+      "insightsAndMistakes": "Conflicting timeframes are normal. Avoid switching charts to justify a preferred direction.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Higher timeframe (HTF) gives broader context; lower timeframe (LTF) gives detail."
+        },
+        {
+          "kind": "diagram",
+          "variant": "1.7"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Example: H4 for broader direction, H1 for intermediate structure, M15 for detail. Directional bias is a provisional expectation."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Conflicting timeframes are normal. Avoid switching charts to justify a preferred direction."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "2.1",
+      "slug": "2-1-liquidity-bsl-and-ssl",
+      "title": "Liquidity: BSL and SSL",
+      "phase": "Liquidity",
+      "phaseIndex": 2,
+      "definition": "Liquidity concerns executable orders. SMC uses visible extremes to estimate potential order concentrations.",
+      "coreConcepts": "Buy-side liquidity (BSL) may include buy stops above highs; sell-side liquidity (SSL) may include sell stops below lows.",
+      "insightsAndMistakes": "These are inferred concentrations, not measured order books. Reaching a level does not guarantee reversal.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Liquidity concerns executable orders. SMC uses visible extremes to estimate potential order concentrations."
+        },
+        {
+          "kind": "diagram",
+          "variant": "2.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Buy-side liquidity (BSL) may include buy stops above highs; sell-side liquidity (SSL) may include sell stops below lows."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "These are inferred concentrations, not measured order books. Reaching a level does not guarantee reversal."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "2.2",
+      "slug": "2-2-equal-highs-lows-and-trendline-liquidity",
+      "title": "Equal Highs/Lows and Trendline Liquidity",
+      "phase": "Liquidity",
+      "phaseIndex": 2,
+      "definition": "Equal highs (EQH) and equal lows (EQL) are repeated extremes near the same price.",
+      "coreConcepts": "EQH may attract BSL; EQL may attract SSL. Trendline liquidity refers to potential orders near repeated diagonal support or resistance.",
+      "insightsAndMistakes": "Use a consistent tolerance; do not force unrelated swings into a formation.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Equal highs (EQH) and equal lows (EQL) are repeated extremes near the same price."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "EQH may attract BSL; EQL may attract SSL. Trendline liquidity refers to potential orders near repeated diagonal support or resistance."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Use a consistent tolerance; do not force unrelated swings into a formation."
+        },
+        {
+          "kind": "diagram",
+          "variant": "2.2"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "2.3",
+      "slug": "2-3-session-liquidity-pdh-and-pdl",
+      "title": "Session Liquidity, PDH and PDL",
+      "phase": "Liquidity",
+      "phaseIndex": 2,
+      "definition": "Session extremes and previous-day extremes are reference levels.",
+      "coreConcepts": "PDH/PDL = previous day high/low; PWH/PWL = previous week high/low. Session high/low are extremes within defined hours.",
+      "insightsAndMistakes": "Broker day boundaries and time zones differ. Use consistent definitions.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Session extremes and previous-day extremes are reference levels."
+        },
+        {
+          "kind": "diagram",
+          "variant": "2.3"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "PDH/PDL = previous day high/low; PWH/PWL = previous week high/low. Session high/low are extremes within defined hours."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Broker day boundaries and time zones differ. Use consistent definitions."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "2.4",
+      "slug": "2-4-liquidity-sweep-vs-break",
+      "title": "Liquidity Sweep vs Break",
+      "phase": "Liquidity",
+      "phaseIndex": 2,
+      "definition": "A sweep crosses a reference level and returns inside it. A break closes beyond the level under the selected rule.",
+      "coreConcepts": "Compare rejection back inside the range with a close outside it. Subsequent movement can clarify the outcome.",
+      "insightsAndMistakes": "A confirmed break can fail. Do not assume reversal before rejection is established.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A sweep crosses a reference level and returns inside it. A break closes beyond the level under the selected rule."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Compare rejection back inside the range with a close outside it. Subsequent movement can clarify the outcome."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "A confirmed break can fail. Do not assume reversal before rejection is established."
+        },
+        {
+          "kind": "diagram",
+          "variant": "2.4"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "2.5",
+      "slug": "2-5-draw-on-liquidity-irl-erl",
+      "title": "Draw on Liquidity (IRL/ERL)",
+      "phase": "Liquidity",
+      "phaseIndex": 2,
+      "definition": "Draw on liquidity (DOL) is a hypothetical price objective.",
+      "coreConcepts": "Internal range liquidity (IRL) refers to relevant liquidity or imbalances inside a defined range; external range liquidity (ERL) refers to potential orders beyond major extremes.",
+      "insightsAndMistakes": "Multiple objectives may coexist. A projected destination is not inevitable.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Draw on liquidity (DOL) is a hypothetical price objective."
+        },
+        {
+          "kind": "diagram",
+          "variant": "2.5"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Internal range liquidity (IRL) refers to relevant liquidity or imbalances inside a defined range; external range liquidity (ERL) refers to potential orders beyond major extremes."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Multiple objectives may coexist. A projected destination is not inevitable."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.1",
+      "slug": "3-1-order-block",
+      "title": "Order Block",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "An order block (OB) is a candle or cluster preceding qualifying directional displacement.",
+      "coreConcepts": "A bullish OB is typically the final bearish candle before qualifying bullish displacement; bearish OB is the reverse. Mitigation means a revisit; fresh means not revisited under the chosen rule.",
+      "insightsAndMistakes": "Define body versus full-candle boundaries. Candle colour alone is insufficient.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "An order block (OB) is a candle or cluster preceding qualifying directional displacement."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "A bullish OB is typically the final bearish candle before qualifying bullish displacement; bearish OB is the reverse. Mitigation means a revisit; fresh means not revisited under the chosen rule."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Define body versus full-candle boundaries. Candle colour alone is insufficient."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.2",
+      "slug": "3-2-fair-value-gap-and-ifvg",
+      "title": "Fair Value Gap and IFVG",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "A fair value gap (FVG) is a three-candle formation with non-overlapping first and third candle ranges across an interval.",
+      "coreConcepts": "Bullish: candle 3 low exceeds candle 1 high. Bearish: candle 3 high is below candle 1 low. CE (consequent encroachment) is the midpoint. IFVG is an invalidated gap examined as an opposite-direction zone.",
+      "insightsAndMistakes": "A gap does not mean no trades occurred there. Not every gap fills.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A fair value gap (FVG) is a three-candle formation with non-overlapping first and third candle ranges across an interval."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.2"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Bullish: candle 3 low exceeds candle 1 high. Bearish: candle 3 high is below candle 1 low. CE (consequent encroachment) is the midpoint. IFVG is an invalidated gap examined as an opposite-direction zone."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "A gap does not mean no trades occurred there. Not every gap fills."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.3",
+      "slug": "3-3-breaker-block",
+      "title": "Breaker Block",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "A breaker is a failed structural zone examined for an opposite-direction reaction.",
+      "coreConcepts": "A former bearish zone breached by bullish displacement may become a bullish breaker; reverse for bearish. Examine preceding liquidity event, structural shift and retest.",
+      "insightsAndMistakes": "Not every failed OB qualifies. Definitions vary.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A breaker is a failed structural zone examined for an opposite-direction reaction."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.3"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "A former bearish zone breached by bullish displacement may become a bullish breaker; reverse for bearish. Examine preceding liquidity event, structural shift and retest."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Not every failed OB qualifies. Definitions vary."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.4",
+      "slug": "3-4-mitigation-block",
+      "title": "Mitigation Block",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "A mitigation block is a zone associated with failed structural continuation and subsequent directional change.",
+      "coreConcepts": "Identify failure to extend the trend, a structural break and return to the originating zone. Unlike a classic breaker, the prior extreme need not be swept.",
+      "insightsAndMistakes": "Distinguish this formation from the general act of mitigating an OB.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A mitigation block is a zone associated with failed structural continuation and subsequent directional change."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.4"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Identify failure to extend the trend, a structural break and return to the originating zone. Unlike a classic breaker, the prior extreme need not be swept."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Distinguish this formation from the general act of mitigating an OB."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.5",
+      "slug": "3-5-rejection-and-propulsion-block",
+      "title": "Rejection and Propulsion Block",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "A rejection block is associated with a prominent wick and rejection of an extreme. A propulsion block is a continuation zone associated with reaction from an existing OB.",
+      "coreConcepts": "Identify the originating zone, reaction and subsequent directional movement.",
+      "insightsAndMistakes": "Not every long wick or continuation candle qualifies. Mentor conventions require review.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A rejection block is associated with a prominent wick and rejection of an extreme. A propulsion block is a continuation zone associated with reaction from an existing OB."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.5"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Identify the originating zone, reaction and subsequent directional movement."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Not every long wick or continuation candle qualifies. Mentor conventions require review."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.6",
+      "slug": "3-6-premium-discount-and-ote",
+      "title": "Premium, Discount and OTE",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "A dealing range is a selected high-low interval. Equilibrium is its midpoint; premium is above and discount below.",
+      "coreConcepts": "OTE (Optimal Trade Entry) commonly refers to a 62–79% retracement, with 70.5% as an intermediate reference. Reverse anchors for bearish movement.",
+      "insightsAndMistakes": "These are relative locations, not fundamental valuation. Avoid changing anchors to fit a preferred outcome.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A dealing range is a selected high-low interval. Equilibrium is its midpoint; premium is above and discount below."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.6"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "OTE (Optimal Trade Entry) commonly refers to a 62–79% retracement, with 70.5% as an intermediate reference. Reverse anchors for bearish movement."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "These are relative locations, not fundamental valuation. Avoid changing anchors to fit a preferred outcome."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "3.7",
+      "slug": "3-7-poi-checklist",
+      "title": "POI Checklist",
+      "phase": "Points of Interest",
+      "phaseIndex": 3,
+      "definition": "A point of interest (POI) is a selected zone for closer analysis.",
+      "coreConcepts": "Illustrative 10-point rubric: structure 2, displacement 2, structural break 2, liquidity 1, freshness 1, price location 1, invalidation 1.",
+      "insightsAndMistakes": "This original rubric measures conformity, not probability of profit. Mentor approval required.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A point of interest (POI) is a selected zone for closer analysis."
+        },
+        {
+          "kind": "diagram",
+          "variant": "3.7"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Illustrative 10-point rubric: structure 2, displacement 2, structural break 2, liquidity 1, freshness 1, price location 1, invalidation 1."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "This original rubric measures conformity, not probability of profit. Mentor approval required."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "4.1",
+      "slug": "4-1-sessions-and-killzones",
+      "title": "Sessions and Killzones",
+      "phase": "Time",
+      "phaseIndex": 4,
+      "definition": "Market participation varies across Sydney, Tokyo, London and New York sessions. Killzones are defined ICT time windows.",
+      "coreConcepts": "Common New York local-time conventions: Asian 8 PM–12 AM; London 2–5 AM; New York AM 7–10 AM; London close 10 AM–12 PM.",
+      "insightsAndMistakes": "Daylight saving affects conversions. Forex has no single centralized exchange schedule. Confirm mentor's preferred windows.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Market participation varies across Sydney, Tokyo, London and New York sessions. Killzones are defined ICT time windows."
+        },
+        {
+          "kind": "diagram",
+          "variant": "4.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Common New York local-time conventions: Asian 8 PM–12 AM; London 2–5 AM; New York AM 7–10 AM; London close 10 AM–12 PM."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Daylight saving affects conversions. Forex has no single centralized exchange schedule. Confirm mentor's preferred windows."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "4.2",
+      "slug": "4-2-silver-bullet",
+      "title": "Silver Bullet",
+      "phase": "Time",
+      "phaseIndex": 4,
+      "definition": "Silver Bullet combines time, liquidity context, displacement and FVG.",
+      "coreConcepts": "Common New York local-time windows: 3–4 AM, 10–11 AM and 2–3 PM. Examine qualifying formations within the selected window.",
+      "insightsAndMistakes": "Time alone is not a directional signal.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Silver Bullet combines time, liquidity context, displacement and FVG."
+        },
+        {
+          "kind": "diagram",
+          "variant": "4.2"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Common New York local-time windows: 3–4 AM, 10–11 AM and 2–3 PM. Examine qualifying formations within the selected window."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Time alone is not a directional signal."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "4.3",
+      "slug": "4-3-power-of-3-amd",
+      "title": "Power of 3 (AMD)",
+      "phase": "Time",
+      "phaseIndex": 4,
+      "definition": "AMD describes accumulation, manipulation and distribution.",
+      "coreConcepts": "Accumulation = consolidation; manipulation = movement beyond its boundary; distribution = subsequent directional expansion.",
+      "insightsAndMistakes": "These are interpretive labels, not proof of coordinated manipulation. Not every day follows this sequence.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "AMD describes accumulation, manipulation and distribution."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Accumulation = consolidation; manipulation = movement beyond its boundary; distribution = subsequent directional expansion."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "These are interpretive labels, not proof of coordinated manipulation. Not every day follows this sequence."
+        },
+        {
+          "kind": "diagram",
+          "variant": "4.3"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "4.4",
+      "slug": "4-4-trading-around-news",
+      "title": "Trading Around News",
+      "phase": "Time",
+      "phaseIndex": 4,
+      "definition": "Economic announcements may change expectations, volatility and execution conditions.",
+      "coreConcepts": "NFP: US employment; CPI: inflation; FOMC: US monetary policy; GDP: growth. Compare actual with forecast and broader expectations.",
+      "insightsAndMistakes": "Spreads and slippage can increase. Favourable data does not guarantee a predictable price response.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Economic announcements may change expectations, volatility and execution conditions."
+        },
+        {
+          "kind": "diagram",
+          "variant": "4.4"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "NFP: US employment; CPI: inflation; FOMC: US monetary policy; GDP: growth. Compare actual with forecast and broader expectations."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Spreads and slippage can increase. Favourable data does not guarantee a predictable price response."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "5.1",
+      "slug": "5-1-top-down-analysis",
+      "title": "Top-Down Analysis",
+      "phase": "Entry Models",
+      "phaseIndex": 5,
+      "definition": "Top-down analysis progresses from broad context to detailed price behaviour.",
+      "coreConcepts": "Example: D1/H4 structure; H1/M15 liquidity and POI; M5/M1 confirmation; then risk and invalidation assessment.",
+      "insightsAndMistakes": "Assign each timeframe a purpose. Avoid starting with a small pattern in isolation.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Top-down analysis progresses from broad context to detailed price behaviour."
+        },
+        {
+          "kind": "diagram",
+          "variant": "5.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Example: D1/H4 structure; H1/M15 liquidity and POI; M5/M1 confirmation; then risk and invalidation assessment."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Assign each timeframe a purpose. Avoid starting with a small pattern in isolation."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "5.2",
+      "slug": "5-2-model-a-sweep-mss-fvg",
+      "title": "Model A: Sweep, MSS, FVG",
+      "phase": "Entry Models",
+      "phaseIndex": 5,
+      "definition": "Model A combines a liquidity sweep, market structure shift (MSS) and FVG.",
+      "coreConcepts": "Sequence: sweep, structural shift with displacement, qualifying three-candle gap, potential retracement. Define invalidation.",
+      "insightsAndMistakes": "Use only information available at the time. A gap alone is not the model.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Model A combines a liquidity sweep, market structure shift (MSS) and FVG."
+        },
+        {
+          "kind": "diagram",
+          "variant": "5.2"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Sequence: sweep, structural shift with displacement, qualifying three-candle gap, potential retracement. Define invalidation."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Use only information available at the time. A gap alone is not the model."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "5.3",
+      "slug": "5-3-model-b-htf-poi-ltf-choch",
+      "title": "Model B: HTF POI + LTF CHoCH",
+      "phase": "Entry Models",
+      "phaseIndex": 5,
+      "definition": "This model examines lower-timeframe structural change inside a higher-timeframe POI.",
+      "coreConcepts": "Identify qualified HTF zone, price contact and relevant LTF CHoCH. Define invalidation and exposure.",
+      "insightsAndMistakes": "Contact alone is not confirmation. Confirmation cannot eliminate losses.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "This model examines lower-timeframe structural change inside a higher-timeframe POI."
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Identify qualified HTF zone, price contact and relevant LTF CHoCH. Define invalidation and exposure."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Contact alone is not confirmation. Confirmation cannot eliminate losses."
+        },
+        {
+          "kind": "diagram",
+          "variant": "5.3"
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "5.4",
+      "slug": "5-4-models-c-d-and-e",
+      "title": "Models C, D and E",
+      "phase": "Entry Models",
+      "phaseIndex": 5,
+      "definition": "Provisional mapping: C = continuation OB/FVG; D = breaker retest; E = Candle Range Theory (CRT).",
+      "coreConcepts": "C: continuation BOS then retracement. D: liquidity event and structural shift then breaker retest. E: reference candle; next candle breaches one extreme and closes inside while opposite extreme remains intact. Bullish sweeps low; bearish sweeps high.",
+      "insightsAndMistakes": "Exact model-to-letter mapping and CRT invalidation rules require source and mentor verification. Do not publish this mapping as confirmed.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Provisional mapping: C = continuation OB/FVG; D = breaker retest; E = Candle Range Theory (CRT)."
+        },
+        {
+          "kind": "diagram",
+          "variant": "5.4"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "C: continuation BOS then retracement. D: liquidity event and structural shift then breaker retest. E: reference candle; next candle breaches one extreme and closes inside while opposite extreme remains intact. Bullish sweeps low; bearish sweeps high."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Exact model-to-letter mapping and CRT invalidation rules require source and mentor verification. Do not publish this mapping as confirmed."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "5.5",
+      "slug": "5-5-confirmation-vs-risk-entry",
+      "title": "Confirmation vs Risk Entry",
+      "phase": "Entry Models",
+      "phaseIndex": 5,
+      "definition": "Confirmation entry waits for additional evidence; risk entry uses a predefined zone without that extra confirmation.",
+      "coreConcepts": "Earlier entry may encounter more unconfirmed formations; later entry may miss rapid movements. Both require invalidation and risk rules.",
+      "insightsAndMistakes": "Neither is inherently superior. Compare with consistent testing and costs.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Confirmation entry waits for additional evidence; risk entry uses a predefined zone without that extra confirmation."
+        },
+        {
+          "kind": "diagram",
+          "variant": "5.5"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Earlier entry may encounter more unconfirmed formations; later entry may miss rapid movements. Both require invalidation and risk rules."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Neither is inherently superior. Compare with consistent testing and costs."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "6.1",
+      "slug": "6-1-risk-rules-and-stop-loss",
+      "title": "Risk Rules and Stop Loss",
+      "phase": "Risk",
+      "phaseIndex": 6,
+      "definition": "Risk management limits planned financial exposure. Stop loss is an instruction intended to exit at a threshold.",
+      "coreConcepts": "Risk = equity × risk fraction. Define structural invalidation, size exposure, account for correlation and daily loss limits. Recovery gain = drawdown/(1 − drawdown): 10% loss needs 11.11%; 20% needs 25%; 50% needs 100%.",
+      "insightsAndMistakes": "Stops can slip. Avoid widening stops without recalculating exposure, revenge trading and excessive leverage.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Risk management limits planned financial exposure. Stop loss is an instruction intended to exit at a threshold."
+        },
+        {
+          "kind": "diagram",
+          "variant": "6.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Risk = equity × risk fraction. Define structural invalidation, size exposure, account for correlation and daily loss limits. Recovery gain = drawdown/(1 − drawdown): 10% loss needs 11.11%; 20% needs 25%; 50% needs 100%."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Stops can slip. Avoid widening stops without recalculating exposure, revenge trading and excessive leverage."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "6.2",
+      "slug": "6-2-take-profit-and-trade-management",
+      "title": "Take Profit and Trade Management",
+      "phase": "Risk",
+      "phaseIndex": 6,
+      "definition": "Take profit is an instruction intended to exit at a favourable price. R expresses outcomes relative to initial planned risk.",
+      "coreConcepts": "Partial close reduces exposure; break-even accounts for costs; trailing stop adjusts under predefined rules. Example: $10 initial risk and $20 gross gain = +2R.",
+      "insightsAndMistakes": "Exit rules change outcome distributions. Include them in testing; avoid emotional changes.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Take profit is an instruction intended to exit at a favourable price. R expresses outcomes relative to initial planned risk."
+        },
+        {
+          "kind": "diagram",
+          "variant": "6.2"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Partial close reduces exposure; break-even accounts for costs; trailing stop adjusts under predefined rules. Example: $10 initial risk and $20 gross gain = +2R."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Exit rules change outcome distributions. Include them in testing; avoid emotional changes."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "7.1",
+      "slug": "7-1-backtesting",
+      "title": "Backtesting",
+      "phase": "Backtest to Live",
+      "phaseIndex": 7,
+      "definition": "Backtesting evaluates predefined rules on historical data, manually or automatically.",
+      "coreConcepts": "Win rate = wins/total. Expectancy = win frequency × average win − loss frequency × average loss (include costs). Example: 40% × 2R − 60% × 1R = 0.2R before costs. Profit factor = gross wins/absolute gross losses. Maximum drawdown = largest peak-to-trough decline.",
+      "insightsAndMistakes": "Avoid look-ahead bias, cherry-picking, overfitting and small samples. Use out-of-sample evaluation. Example is hypothetical.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Backtesting evaluates predefined rules on historical data, manually or automatically."
+        },
+        {
+          "kind": "diagram",
+          "variant": "7.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Win rate = wins/total. Expectancy = win frequency × average win − loss frequency × average loss (include costs). Example: 40% × 2R − 60% × 1R = 0.2R before costs. Profit factor = gross wins/absolute gross losses. Maximum drawdown = largest peak-to-trough decline."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Avoid look-ahead bias, cherry-picking, overfitting and small samples. Use out-of-sample evaluation. Example is hypothetical."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "7.2",
+      "slug": "7-2-trading-journal",
+      "title": "Trading Journal",
+      "phase": "Backtest to Live",
+      "phaseIndex": 7,
+      "definition": "A journal records analytical decisions, execution and outcomes.",
+      "coreConcepts": "Record date, instrument, session, bias, model, entry, SL, TP, size, result in R, screenshots, emotional state and rule compliance.",
+      "insightsAndMistakes": "A profitable outcome does not establish correct execution. Record decisions, not just money.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "A journal records analytical decisions, execution and outcomes."
+        },
+        {
+          "kind": "diagram",
+          "variant": "7.2"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Record date, instrument, session, bias, model, entry, SL, TP, size, result in R, screenshots, emotional state and rule compliance."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "A profitable outcome does not establish correct execution. Record decisions, not just money."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "7.3",
+      "slug": "7-3-demo-to-live",
+      "title": "Demo to Live",
+      "phase": "Backtest to Live",
+      "phaseIndex": 7,
+      "definition": "Demo practice uses simulated capital. Forward testing evaluates rules on newly developing data.",
+      "coreConcepts": "Progress from historical evaluation to demo, consistency review and independent live-risk readiness assessment. Prop firms may impose evaluation fees, drawdown limits and simulated or funded account rules.",
+      "insightsAndMistakes": "Demo fills and emotional pressure differ from live trading. Short-term profitability is not proof of readiness.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Demo practice uses simulated capital. Forward testing evaluates rules on newly developing data."
+        },
+        {
+          "kind": "diagram",
+          "variant": "7.3"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Progress from historical evaluation to demo, consistency review and independent live-risk readiness assessment. Prop firms may impose evaluation fees, drawdown limits and simulated or funded account rules."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Demo fills and emotional pressure differ from live trading. Short-term profitability is not proof of readiness."
+        }
+      ],
+      "glossaryTerms": []
+    },
+    {
+      "id": "8.1",
+      "slug": "8-1-mistakes-master-checklist-glossary",
+      "title": "Mistakes, Master Checklist, Glossary",
+      "phase": "Final",
+      "phaseIndex": 8,
+      "definition": "Common mistakes: overtrading, revenge trading, fear of missing out, excessive leverage, chasing price, inconsistent swings, premature confirmation, ignoring news or costs, moving stops, strategy hopping, cherry-picking and neglecting journals.",
+      "coreConcepts": "Master checklist: structure; liquidity; qualified POI; price location; session/news; model confirmation; risk/invalidation; exit rules. See glossary below.",
+      "insightsAndMistakes": "Consistent analysis, controlled exposure and objective evaluation matter more than accumulating terminology.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Common mistakes: overtrading, revenge trading, fear of missing out, excessive leverage, chasing price, inconsistent swings, premature confirmation, ignoring news or costs, moving stops, strategy hopping, cherry-picking and neglecting journals."
+        },
+        {
+          "kind": "diagram",
+          "variant": "8.1"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Master checklist: structure; liquidity; qualified POI; price location; session/news; model confirmation; risk/invalidation; exit rules. See glossary below."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Consistent analysis, controlled exposure and objective evaluation matter more than accumulating terminology."
+        }
+      ],
+      "glossaryTerms": []
+    }
+  ],
+  "indicators": [
+    {
+      "id": "IND-01",
+      "slug": "simple-moving-average",
+      "title": "Simple Moving Average (SMA)",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "SMA is the arithmetic mean of the last n prices.",
+      "coreConcepts": "SMA = sum of prices/n. Common periods: 20, 50, 100, 200. Golden cross: shorter average crosses above longer; death cross: reverse.",
+      "insightsAndMistakes": "Lagging indicator; repeated false signals may occur in ranges. Not guaranteed support/resistance.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "SMA is the arithmetic mean of the last n prices."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-01"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "SMA = sum of prices/n. Common periods: 20, 50, 100, 200. Golden cross: shorter average crosses above longer; death cross: reverse."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Lagging indicator; repeated false signals may occur in ranges. Not guaranteed support/resistance."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Simple Moving Average (SMA)"
+    },
+    {
+      "id": "IND-02",
+      "slug": "exponential-moving-average",
+      "title": "Exponential Moving Average (EMA)",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "EMA weights recent prices more heavily.",
+      "coreConcepts": "EMA(t) = alpha × price(t) + (1 − alpha) × EMA(t−1); alpha = 2/(n+1). Often initialized with SMA. Common periods: 9, 12, 20, 26, 50, 200.",
+      "insightsAndMistakes": "Faster response also increases noise sensitivity.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "EMA weights recent prices more heavily."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-02"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "EMA(t) = alpha × price(t) + (1 − alpha) × EMA(t−1); alpha = 2/(n+1). Often initialized with SMA. Common periods: 9, 12, 20, 26, 50, 200."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Faster response also increases noise sensitivity."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Exponential Moving Average (EMA)"
+    },
+    {
+      "id": "IND-03",
+      "slug": "relative-strength-index",
+      "title": "Relative Strength Index (RSI)",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "RSI measures relative magnitude of recent gains and losses.",
+      "coreConcepts": "RSI = 100 − 100/(1+RS), where RS is Wilder-smoothed average gain divided by average loss. Typical period 14; thresholds 30/70, midpoint 50. Regular divergence: price new extreme not confirmed by RSI; hidden divergence: price higher low with RSI lower low, or reverse for bearish.",
+      "insightsAndMistakes": "Zero loss with positive gains gives 100; flat series handling varies. Extreme readings can persist.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "RSI measures relative magnitude of recent gains and losses."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-03"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "RSI = 100 − 100/(1+RS), where RS is Wilder-smoothed average gain divided by average loss. Typical period 14; thresholds 30/70, midpoint 50. Regular divergence: price new extreme not confirmed by RSI; hidden divergence: price higher low with RSI lower low, or reverse for bearish."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Zero loss with positive gains gives 100; flat series handling varies. Extreme readings can persist."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Relative Strength Index (RSI)"
+    },
+    {
+      "id": "IND-04",
+      "slug": "macd",
+      "title": "MACD",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "Moving Average Convergence Divergence compares two EMAs.",
+      "coreConcepts": "MACD = EMA12 − EMA26; signal = EMA9 of MACD; histogram = MACD − signal. Zero means underlying EMAs equal. Crossovers compare MACD and signal.",
+      "insightsAndMistakes": "Shrinking histogram means narrowing difference, not necessarily reversal.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Moving Average Convergence Divergence compares two EMAs."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-04"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "MACD = EMA12 − EMA26; signal = EMA9 of MACD; histogram = MACD − signal. Zero means underlying EMAs equal. Crossovers compare MACD and signal."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Shrinking histogram means narrowing difference, not necessarily reversal."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "MACD"
+    },
+    {
+      "id": "IND-05",
+      "slug": "bollinger-bands",
+      "title": "Bollinger Bands",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "Bands describe dispersion around a moving average.",
+      "coreConcepts": "Middle = SMA20; upper/lower = middle ± 2 standard deviations. BandWidth = (upper − lower)/middle; %B = (price − lower)/(upper − lower), where denominators are nonzero. Squeeze = contraction; expansion = widening.",
+      "insightsAndMistakes": "Price may follow an outer band in strong trends. A touch is not a reversal signal.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Bands describe dispersion around a moving average."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-05"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Middle = SMA20; upper/lower = middle ± 2 standard deviations. BandWidth = (upper − lower)/middle; %B = (price − lower)/(upper − lower), where denominators are nonzero. Squeeze = contraction; expansion = widening."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Price may follow an outer band in strong trends. A touch is not a reversal signal."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Bollinger Bands"
+    },
+    {
+      "id": "IND-06",
+      "slug": "average-true-range",
+      "title": "Average True Range (ATR)",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "ATR measures volatility, not direction.",
+      "coreConcepts": "True range = max(high−low, absolute(high−previous close), absolute(low−previous close)). Typical Wilder smoothing: 14 periods. Normalized ATR = 100 × ATR/price.",
+      "insightsAndMistakes": "Rising ATR can accompany either direction. Useful for comparing volatility and stop distances.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "ATR measures volatility, not direction."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-06"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "True range = max(high−low, absolute(high−previous close), absolute(low−previous close)). Typical Wilder smoothing: 14 periods. Normalized ATR = 100 × ATR/price."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Rising ATR can accompany either direction. Useful for comparing volatility and stop distances."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Average True Range (ATR)"
+    },
+    {
+      "id": "IND-07",
+      "slug": "stochastic-oscillator",
+      "title": "Stochastic Oscillator",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "Stochastic measures close position in a recent high-low range.",
+      "coreConcepts": "%K = 100 × (close−lowest low)/(highest high−lowest low), when range is nonzero. %D is a moving average of %K. Fast/slow versions differ in smoothing. Typical thresholds 20/80.",
+      "insightsAndMistakes": "RSI and Stochastic are both price-derived; they are not independent confirmations.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Stochastic measures close position in a recent high-low range."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-07"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "%K = 100 × (close−lowest low)/(highest high−lowest low), when range is nonzero. %D is a moving average of %K. Fast/slow versions differ in smoothing. Typical thresholds 20/80."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "RSI and Stochastic are both price-derived; they are not independent confirmations."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Stochastic Oscillator"
+    },
+    {
+      "id": "IND-08",
+      "slug": "average-directional-index",
+      "title": "Average Directional Index (ADX)",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "ADX measures directional trend strength, not direction.",
+      "coreConcepts": "+DI and −DI are 100 times smoothed positive/negative directional movement divided by smoothed true range. DX = 100 × absolute(+DI − −DI)/(+DI + −DI), when denominator is nonzero. ADX is Wilder-smoothed DX, commonly 14 periods. 20/25 are conventional thresholds.",
+      "insightsAndMistakes": "High ADX can accompany either bullish or bearish movement.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "ADX measures directional trend strength, not direction."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-08"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "+DI and −DI are 100 times smoothed positive/negative directional movement divided by smoothed true range. DX = 100 × absolute(+DI − −DI)/(+DI + −DI), when denominator is nonzero. ADX is Wilder-smoothed DX, commonly 14 periods. 20/25 are conventional thresholds."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "High ADX can accompany either bullish or bearish movement."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Average Directional Index (ADX)"
+    },
+    {
+      "id": "IND-09",
+      "slug": "volume-weighted-average-price",
+      "title": "Volume Weighted Average Price (VWAP)",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "VWAP is average price weighted by recorded volume.",
+      "coreConcepts": "VWAP = sum(price × volume)/sum(volume), when total volume is positive. Session VWAP resets; anchored VWAP starts at a selected point.",
+      "insightsAndMistakes": "Spot FX tick volume is not consolidated traded volume. Data source matters.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "VWAP is average price weighted by recorded volume."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-09"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "VWAP = sum(price × volume)/sum(volume), when total volume is positive. Session VWAP resets; anchored VWAP starts at a selected point."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Spot FX tick volume is not consolidated traded volume. Data source matters."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Volume Weighted Average Price (VWAP)"
+    },
+    {
+      "id": "IND-10",
+      "slug": "fibonacci-retracement",
+      "title": "Fibonacci Retracement",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "Retracement levels divide a selected movement into proportional reference points.",
+      "coreConcepts": "Common levels: 23.6%, 38.2%, 50%, 61.8%, 78.6%. For upward movement from L to H, retracement price = H − fraction × (H−L); reverse for downward movement. Extensions project beyond the range.",
+      "insightsAndMistakes": "50% is a conventional midpoint, not a Fibonacci ratio. Use consistent anchors.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Retracement levels divide a selected movement into proportional reference points."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-10"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Common levels: 23.6%, 38.2%, 50%, 61.8%, 78.6%. For upward movement from L to H, retracement price = H − fraction × (H−L); reverse for downward movement. Extensions project beyond the range."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "50% is a conventional midpoint, not a Fibonacci ratio. Use consistent anchors."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Fibonacci Retracement"
+    },
+    {
+      "id": "IND-11",
+      "slug": "ichimoku-cloud",
+      "title": "Ichimoku Cloud",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "Ichimoku combines price-range midpoints for trend and equilibrium context.",
+      "coreConcepts": "Tenkan: 9-period midpoint; Kijun: 26-period midpoint; Span A: average of Tenkan and Kijun; Span B: 52-period midpoint. A and B plotted 26 periods forward; Chikou is close plotted 26 periods backward. Kumo is the cloud between A and B.",
+      "insightsAndMistakes": "Forward plotting does not use future data. Cloud boundaries are not guaranteed reaction levels.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Ichimoku combines price-range midpoints for trend and equilibrium context."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-11"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Tenkan: 9-period midpoint; Kijun: 26-period midpoint; Span A: average of Tenkan and Kijun; Span B: 52-period midpoint. A and B plotted 26 periods forward; Chikou is close plotted 26 periods backward. Kumo is the cloud between A and B."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Forward plotting does not use future data. Cloud boundaries are not guaranteed reaction levels."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Ichimoku Cloud"
+    },
+    {
+      "id": "IND-12",
+      "slug": "volume-and-tick-volume",
+      "title": "Volume and Tick Volume",
+      "phase": "",
+      "phaseIndex": -1,
+      "definition": "Real volume measures traded quantity at a venue; tick volume counts recorded updates.",
+      "coreConcepts": "Relative volume compares current activity with a historical average. Volume divergence compares price progression with volume behaviour. Futures volume can provide supplementary context.",
+      "insightsAndMistakes": "Spot Forex lacks a consolidated global volume feed. Increased activity does not establish institutional buying.",
+      "contentBlocks": [
+        {
+          "kind": "text",
+          "label": "Definition",
+          "text": "Real volume measures traded quantity at a venue; tick volume counts recorded updates."
+        },
+        {
+          "kind": "diagram",
+          "variant": "IND-12"
+        },
+        {
+          "kind": "text",
+          "label": "Core concepts",
+          "text": "Relative volume compares current activity with a historical average. Volume divergence compares price progression with volume behaviour. Futures volume can provide supplementary context."
+        },
+        {
+          "kind": "text",
+          "label": "Professional insight / common mistakes",
+          "text": "Spot Forex lacks a consolidated global volume feed. Increased activity does not establish institutional buying."
+        }
+      ],
+      "glossaryTerms": [],
+      "name": "Volume and Tick Volume"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "SMC",
+      "definition": "Smart Money Concepts"
+    },
+    {
+      "term": "ICT",
+      "definition": "Inner Circle Trader"
+    },
+    {
+      "term": "OHLC",
+      "definition": "Open, High, Low, Close"
+    },
+    {
+      "term": "HH/HL",
+      "definition": "Higher High/Low"
+    },
+    {
+      "term": "LH/LL",
+      "definition": "Lower High/Low"
+    },
+    {
+      "term": "BOS",
+      "definition": "Break of Structure"
+    },
+    {
+      "term": "CHoCH",
+      "definition": "Change of Character"
+    },
+    {
+      "term": "IDM",
+      "definition": "Inducement"
+    },
+    {
+      "term": "HTF/LTF",
+      "definition": "Higher/Lower Timeframe"
+    },
+    {
+      "term": "BSL/SSL",
+      "definition": "Buy/Sell-Side Liquidity"
+    },
+    {
+      "term": "EQH/EQL",
+      "definition": "Equal Highs/Lows"
+    },
+    {
+      "term": "PDH/PDL",
+      "definition": "Previous Day High/Low"
+    },
+    {
+      "term": "PWH/PWL",
+      "definition": "Previous Week High/Low"
+    },
+    {
+      "term": "DOL",
+      "definition": "Draw on Liquidity"
+    },
+    {
+      "term": "IRL/ERL",
+      "definition": "Internal/External Range Liquidity"
+    },
+    {
+      "term": "POI",
+      "definition": "Point of Interest"
+    },
+    {
+      "term": "OB",
+      "definition": "Order Block"
+    },
+    {
+      "term": "FVG",
+      "definition": "Fair Value Gap"
+    },
+    {
+      "term": "IFVG",
+      "definition": "Inverse Fair Value Gap"
+    },
+    {
+      "term": "CE",
+      "definition": "Consequent Encroachment"
+    },
+    {
+      "term": "OTE",
+      "definition": "Optimal Trade Entry"
+    },
+    {
+      "term": "AMD",
+      "definition": "Accumulation, Manipulation, Distribution"
+    },
+    {
+      "term": "MSS",
+      "definition": "Market Structure Shift"
+    },
+    {
+      "term": "CRT",
+      "definition": "Candle Range Theory"
+    },
+    {
+      "term": "SL",
+      "definition": "Stop Loss"
+    },
+    {
+      "term": "TP",
+      "definition": "Take Profit"
+    },
+    {
+      "term": "BE",
+      "definition": "Break-even"
+    },
+    {
+      "term": "R",
+      "definition": "Initial planned risk unit."
+    }
+  ]
+}

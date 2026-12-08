@@ -1,0 +1,29 @@
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env
+.env.*
+*.log
+
+# Private source manuscript and review material
+SMC_Master_Manuscript_v1_Draft.docx
+source/
+CONTENT_REVIEW.md
+
+
+# Unused Azure deployment configuration
+.azure/
+staticwebapp.config.json
+
+# Generated visual testing artifacts
+screenshots/
+
+# Additional local security files
+*.pem
+*.key
+.aws/
+
+.github/workflows/azure-static-web-app.yml
